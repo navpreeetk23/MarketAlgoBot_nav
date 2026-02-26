@@ -1,0 +1,52 @@
+{
+    "title": "Json file",
+    "description": "Json file is a file that contains data in a structured format.",
+    "icon": "json.png",
+    "content": "Json file is a file that contains data in a structured format.",
+    "datatypes": {
+        "string": "A string is a sequence of characters.",
+        "number": "A number is a numeric value.e.g. 123",
+        "boolean": "A boolean is a true or false value.e.g. true or false",
+
+        "array": "An array is a list of values.e.g. [1, 2, 3]",
+        "object": "An object is a collection of key-value pairs.e.g. {name: 'John', age: 30}"
+    },
+    "rules": "Key is always a string and value is always a string, number, boolean, array, or object.",
+    "example"      : {
+        "string": "Hello",
+        "number": 123.4,
+        "boolean": true,
+        "array": ["Hello", 123, true],
+        "object": {
+            "name": "John",
+            "age": 30,
+            "isStudent": true
+        }
+    },
+    "syntax 1": {
+        "format": "{   Key : Value ,  Key : Value, Key : array or object   }",
+        "example": {
+            "name": "John",
+            "age": 30,
+            "isStudent": true,
+            "hobbies": ["reading", "writing", "coding"]
+        }
+    },
+    "syntax 2": {
+        "format": "[ Value, Value, Value]",
+        "example": [ "Hello", 123, true, 45 ],
+        "description": "Array is a list of values.e.g. [1, 2, 3]"
+    },
+    "syntax 3": {
+        "format": "[ Object, Value, Value]",
+        "example": [ 
+                { 
+                    "name": "John", 
+                    "age": 30, 
+                    "isStudent": true 
+                }, 
+                "Hello", 
+                123 ],
+        "description": "Object is a collection of key-value pairs.e.g. {name: 'John', age: 30}"
+    }
+}
